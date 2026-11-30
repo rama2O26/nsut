@@ -294,5 +294,5 @@ window.RAMA_DATA = {
   }
  }
 };
-window.RAMA_DATA.rooms = {};
+window.RAMA_DATA.rooms = {"ms1": "Room 002/8A", "ms2": "Room 003/8A", "ms3": "Room 102/8A", "ms4": "Room 103/8A", "ms5": "Room 110/8A", "ms6": "Room 206/8A", "ms7": "Room 215/5", "ms8": "Room 216/5", "ms9": "Room 217/5", "ms10": "Room 221/5", "ms11": "Room 222/5"};
 window.RAMA_DATA.talks = {};

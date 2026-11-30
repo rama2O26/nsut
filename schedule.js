@@ -28,7 +28,7 @@ function open(html,from){var d=ensureDialog();document.getElementById('sch-dlg-b
 var DAYN={'22':'Tuesday 22 December','23':'Wednesday 23 December','24':'Thursday 24 December'};
 function keynote(day,slot,from){
   var id=(D.keynoteSlots||{})[day+'-'+slot],sp=id&&D.keynoteSpeakers[id],t=D.keynoteTimes[slot],h;
-  h='<p class="sch-dlg-kick">Keynote Lecture '+slot+' · '+DAYN[day]+' · '+t[0]+'–'+t[1]+'</p>';
+  h='<p class="sch-dlg-kick">'+(slot==1?'Plenary Talk':'Keynote talk · parallel session '+(slot-1))+' · '+DAYN[day]+' · '+t[0]+'–'+t[1]+'</p>';
   if(sp){
     h+='<div class="sch-kn-card">'+(sp.photo?'<img src="'+esc(sp.photo)+'" alt="'+esc(sp.name)+'" width="120" height="120">':'')+'<div><h2 id="sch-dlg-title">'+(sp.url?'<a href="'+esc(sp.url)+'" target="_blank" rel="noopener">'+esc(sp.name)+'</a>':esc(sp.name))+'</h2><p class="sch-kn-aff">'+esc(sp.affil)+'</p></div></div>'+
        '<h3 class="sch-dlg-h">Title of talk</h3><p class="sch-kn-talk">'+(sp.talk?esc(sp.talk):'To be announced')+'</p>'+(sp.abstract?'<p>'+esc(sp.abstract)+'</p>':'');
