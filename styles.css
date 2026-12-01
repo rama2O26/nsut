@@ -429,3 +429,6 @@ html.sch-lock{overflow:hidden}
 .sch-hit:hover{background:rgba(255,255,255,.45)}
 .sch-row.sch-brk{background:transparent;border-left-color:transparent}
 @media print{.sch-row.sch-kn,.sch-row.sch-ct,.sch-row.sch-on,.sch-row.sch-cer,.sch-row.sch-gala,.sch-row.sch-reg{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+
+/* Abstract submission closed */
+.btn.is-closed{opacity:.6;cursor:default;filter:grayscale(.5);pointer-events:none}
