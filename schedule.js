@@ -7,10 +7,19 @@ function fmt(m){return ('0'+Math.floor(m/60)).slice(-2)+':'+('0'+m%60).slice(-2)
 function slots(b){var s=tm(b.start),e=tm(b.end),n=b.n,L=(e-s)/n,out=[];for(var i=0;i<n;i++)out.push(fmt(Math.round(s+i*L))+'–'+fmt(Math.round(s+(i+1)*L)));return out;}
 function talksFor(ms,blk){return ((D.talks||{})[ms]||{})[blk]||[];}
 function roomOf(ms){return (D.rooms||{})[ms]||'';}
-function blockList(ms,blk,showTimes){
-  var b=D.blocks[blk],sl=slots(b),t=talksFor(ms,blk),h='<ol class="ss-talks">';
-  for(var i=0;i<b.n;i++){var x=t[i];
-    h+='<li><span class="ss-t">'+sl[i]+'</span>'+(x?'<span class="ss-x"><b>'+esc(x.title||'Title to be announced')+'</b><em>'+esc(x.speaker||'')+(x.affil?', '+esc(x.affil):'')+'</em></span>':'<span class="ss-x ss-tba">Talk to be announced</span>')+'</li>';}
+function blockList(ms,blk){
+  var b=D.blocks[blk],t=talksFor(ms,blk),any=Object.keys((D.talks||{})[ms]||{}).length,h;
+  if(!t.length){
+    if(any) return '<p class="ss-none">No talks scheduled in this session.</p>';
+    var sl=slots(b);h='<ol class="ss-talks">';
+    for(var i=0;i<b.n;i++)h+='<li><span class="ss-t">'+sl[i]+'</span><span class="ss-x ss-tba">Talk to be announced</span></li>';
+    return h+'</ol>';
+  }
+  h='<ol class="ss-talks">';
+  t.forEach(function(x){
+    var who=esc(x.speaker||'')+(x.affil?', '+esc(x.affil):'');
+    h+='<li class="'+(x.invited?'ss-inv':'')+'"><span class="ss-t">'+esc(x.time||'')+'</span><span class="ss-x">'+(x.invited?'<span class="ss-badge">Invited speaker</span>':'')+(x.title?'<b>'+esc(x.title)+'</b><em>'+who+'</em>':'<b>'+who+'</b>'+(x.invited?'':'<em class="ss-tba">Title to be announced</em>'))+'</span></li>';
+  });
   return h+'</ol>';
 }
 /* ---------- dialog on schedule page ---------- */
@@ -39,7 +48,7 @@ function keynote(day,slot,from){
   open(h,from);
 }
 function block(blk,from){
-  var b=D.blocks[blk],h='<p class="sch-dlg-kick">'+esc(b.date)+' · '+b.start+'–'+b.end+' · '+(b.mode==='online'?'Online':'In person')+'</p><h2 id="sch-dlg-title">'+(b.mode==='online'?'Online Presentations':'Contributed Talks')+': parallel sessions</h2><p class="sch-dlg-sub">'+b.n+' talks in each of the 11 symposia'+(b.mode==='online'?' (online)':'')+'. Select a symposium to see its full schedule.</p><div class="sch-sym-grid">';
+  var b=D.blocks[blk],h='<p class="sch-dlg-kick">'+esc(b.date)+' · '+b.start+'–'+b.end+' · '+(b.mode==='online'?'Online':'In person')+'</p><h2 id="sch-dlg-title">'+(b.mode==='online'?'Online Presentations':'Contributed Talks')+': parallel sessions</h2><p class="sch-dlg-sub">Select a symposium to see its full schedule. Expand a row to preview its talks.</p><p class="sch-tent">Tentative schedule · subject to change</p><div class="sch-sym-grid">';
   D.symposia.forEach(function(s){
     var r=roomOf(s.id);
     h+='<details class="sch-sym"><summary><span class="sch-sym-no">MS'+s.no+'</span><a href="symposium-schedule.html#'+s.id+'">'+esc(s.title)+'</a><span class="sch-sym-room">'+(b.mode==='online'?'Online':(r?esc(r):'Room TBA'))+'<i class="sch-chev" aria-hidden="true">▾</i></span></summary>'+blockList(s.id,blk)+'</details>';
