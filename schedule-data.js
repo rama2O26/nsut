@@ -88,7 +88,8 @@ window.RAMA_DATA = {
    "title": "Optimization theory and its applications in science & engineering",
    "conveners": [
     "Dr. Bharti Sharma",
-    "Dr. Arvind Kumar"
+    "Dr. Arvind Kumar",
+    "Dr. Manisha Malik"
    ]
   },
   {
