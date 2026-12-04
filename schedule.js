@@ -17,8 +17,8 @@ function blockList(ms,blk){
   }
   h='<ol class="ss-talks">';
   t.forEach(function(x){
-    var who=esc(x.speaker||'')+(x.affil?', '+esc(x.affil):'');
-    h+='<li class="'+(x.invited?'ss-inv':'')+'"><span class="ss-t">'+esc(x.time||'')+'</span><span class="ss-x">'+(x.invited?'<span class="ss-badge">Invited speaker</span>':'')+(x.title?'<b>'+esc(x.title)+'</b><em>'+who+'</em>':'<b>'+who+'</b>'+(x.invited?'':'<em class="ss-tba">Title to be announced</em>'))+'</span></li>';
+    var aff=x.affil?'<span class="ss-aff">, '+esc(x.affil)+'</span>':'',who=esc(x.speaker||'')+aff;
+    h+='<li class="'+(x.invited?'ss-inv':'')+'"><span class="ss-t">'+esc(x.time||'')+'</span><span class="ss-x">'+(x.invited?'<span class="ss-badge">Invited speaker</span>':'')+(x.title?'<b>'+esc(x.title)+'</b><em>'+who+'</em>':'<b>'+esc(x.speaker||'')+'</b>'+aff+(x.invited?'':'<em class="ss-tba">Title to be announced</em>'))+'</span></li>';
   });
   return h+'</ol>';
 }

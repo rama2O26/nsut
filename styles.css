@@ -441,3 +441,4 @@ html.sch-lock{overflow:hidden}
 .ss-x b{display:inline}.ss-x em{display:block}
 .ss-inv .ss-x b{color:var(--ink)}
 .ss-x>b:only-of-type{display:inline}
+.ss-aff{color:var(--paper-text-soft);font-style:normal;font-weight:400}
