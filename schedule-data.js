@@ -196,105 +196,133 @@ window.RAMA_DATA = {
   ]
  },
  "keynoteSpeakers": {
-  "zhilin-li": {
-   "name": "Prof. Zhilin Li",
-   "affil": "North Carolina State University",
-   "talk": "Numerical analysis",
-   "photo": "zhilin-li.jpg",
-   "url": "https://zhilin.math.ncsu.edu"
-  },
-  "naim-latif-braha": {
-   "name": "Prof. Naim Latif Braha",
-   "affil": "University of Prishtina, Kosovo",
-   "talk": "Approximate Theory, Polynomial Operators and Applications",
-   "photo": "naim-latif-braha.jpg",
-   "url": "https://www.researchgate.net/profile/Naim-Braha-2"
-  },
-  "ana-maria-acu": {
-   "name": "Prof. Ana Maria Acu",
-   "affil": "Lucian Blaga University of Sibiu, Romania",
-   "talk": "Approximation Theory",
-   "photo": "ana-maria-acu.jpg",
-   "url": "https://scholar.google.com/citations?user=Q3ssLvUAAAAJ&amp;hl=ro"
-  },
-  "sandeep-kumar-shukla": {
-   "name": "Prof. Sandeep Kumar Shukla",
-   "affil": "Director, IIIT Hyderabad",
-   "talk": "Cyber Security, Embedded Systems",
-   "photo": "sandeep-kumar-shukla.jpg",
-   "url": "https://www.iiit.ac.in/faculty/sandeep-kumar-shukla/"
-  },
-  "sanjeev-kumar-msdu": {
-   "name": "Prof. Sanjeev Kumar",
-   "affil": "Vice Chancellor, MSD University, Azamgarh",
-   "talk": "Mathematical Modeling and Fuzzy Modeling",
-   "photo": "sanjeev-kumar-msdu.jpg",
-   "url": "https://msdu.ac.in/administration/vice-chancellor"
-  },
-  "ram-jiwari": {
-   "name": "Prof. Ram Jiwari",
-   "affil": "IIT Roorkee",
-   "talk": "Numerical Analysis and Wavelet Analysis",
-   "photo": "ram-jiwari.jpg",
-   "url": "https://iitr.ac.in/Departments/Mathematics%20Department/People/Faculty/100664.html"
-  },
-  "sanjeev-malik": {
-   "name": "Prof. Sanjeev Kumar",
-   "affil": "IIT Roorkee",
-   "talk": "Machine Learning",
-   "photo": "sanjeev-malik.jpg",
-   "url": "https://www.iitr.ac.in/~MA/Malikfma"
-  },
-  "rajesh-pandey": {
-   "name": "Prof. Rajesh Pandey",
-   "affil": "IIT BHU",
-   "talk": "Numerical Analysis and Fractional PDEs",
-   "photo": "rajesh-pandey.jpg",
-   "url": "https://iitbhu.ac.in/dept/mat/people/rkpandeymat"
-  },
-  "dharmraja": {
-   "name": "Prof. S. Dharmraja",
-   "affil": "IIT Delhi",
-   "talk": "Stochastic Modeling, Statistical Data Analysis",
-   "photo": "dharmraja.jpg",
-   "url": "https://web.iitd.ac.in/~dharmar/"
-  },
-  "mahesh-c-joshi": {
-   "name": "Prof. Mahesh C. Joshi",
-   "affil": "Kumaun University, DSB Campus, Nainital, Uttarakhand",
-   "talk": "Geometry and Topology",
-   "photo": "mahesh-c-joshi.jpg",
-   "url": "https://www.kunainital.ac.in/faculties/faculty-of-science/mathematics-department"
-  },
-  "cp-singh": {
-   "name": "Prof. C. P. Singh",
-   "affil": "Delhi Technological University",
-   "talk": "General Relativity and Cosmology",
-   "photo": "cp-singh.jpg",
-   "url": "https://dtu.ac.in/modules/faculty_profile_new/faculty_index.php?uname=cpsingh"
-  },
-  "sanjeev-singh": {
-   "name": "Dr. Sanjeev Singh",
-   "affil": "IIT Indore",
-   "talk": "Special Functions",
-   "photo": "sanjeev-singh.jpg",
-   "url": "https://people.iiti.ac.in/~snjvsngh/"
-  },
-  "nk-tomar": {
-   "name": "Dr. N. K. Tomar",
-   "affil": "IIT Patna",
-   "talk": "Mathematical Control Theory",
-   "photo": "nk-tomar.jpg",
-   "url": "https://scholar.google.co.in/citations?user=WHEUGkYAAAAJ&amp;hl=en"
-  },
-  "prashant-srivastava": {
-   "name": "Dr. Prashant Srivastava",
-   "affil": "IIT Patna",
-   "talk": "Mathematical Modeling in Biological systems and Nonlinear Dynamics",
-   "photo": "prashant-srivastava.jpg",
-   "url": "https://www.iitp.ac.in/~pksri/"
-  }
+ "ana-maria-acu": {
+  "name": "Prof. Ana Maria Acu",
+  "affil": "Lucian Blaga University of Sibiu, Romania",
+  "talk": "Approximation Theory",
+  "photo": "ana-maria-acu.jpg",
+  "url": "https://scholar.google.com/citations?user=Q3ssLvUAAAAJ&amp;hl=ro"
+ },
+ "naim-latif-braha": {
+  "name": "Prof. Naim Latif Braha",
+  "affil": "University of Prishtina, Kosovo",
+  "talk": "Approximate Theory, Polynomial Operators and Applications",
+  "photo": "naim-latif-braha.jpg",
+  "url": "https://www.researchgate.net/profile/Naim-Braha-2"
+ },
+ "mahesh-c-joshi": {
+  "name": "Prof. Mahesh C. Joshi",
+  "affil": "Kumaun University, Nainital",
+  "talk": "Geometry and Topology",
+  "photo": "mahesh-c-joshi.jpg",
+  "url": "https://www.kunainital.ac.in/faculties/faculty-of-science/mathematics-department"
+ },
+ "rajesh-pandey": {
+  "name": "Prof. Rajesh Kumar Pandey",
+  "affil": "IIT (BHU) Varanasi",
+  "talk": "Numerical Analysis and Fractional PDEs",
+  "photo": "rajesh-pandey.jpg",
+  "url": "https://iitbhu.ac.in/dept/mat/people/rkpandeymat"
+ },
+ "ram-jiwari": {
+  "name": "Prof. Ram Jiwari",
+  "affil": "IIT Roorkee",
+  "talk": "Numerical Analysis and Wavelet Analysis",
+  "photo": "ram-jiwari.jpg",
+  "url": "https://iitr.ac.in/Departments/Mathematics%20Department/People/Faculty/100664.html"
+ },
+ "sanjeev-malik": {
+  "name": "Prof. Sanjeev Kumar Malik",
+  "affil": "IIT Roorkee",
+  "talk": "Machine Learning",
+  "photo": "sanjeev-malik.jpg",
+  "url": "https://www.iitr.ac.in/~MA/Malikfma"
+ },
+ "sandeep-kumar-shukla": {
+  "name": "Prof. Sandeep Kumar Shukla",
+  "affil": "IIIT Hyderabad",
+  "talk": "Cyber Security, Embedded Systems",
+  "photo": "sandeep-kumar-shukla.jpg",
+  "url": "https://www.iiit.ac.in/faculty/sandeep-kumar-shukla/"
+ },
+ "sanjeev-singh": {
+  "name": "Prof. Sanjeev Singh",
+  "affil": "IIT Indore",
+  "talk": "Special Functions",
+  "photo": "sanjeev-singh.jpg",
+  "url": "https://people.iiti.ac.in/~snjvsngh/"
+ },
+ "nk-tomar": {
+  "name": "Prof. Nutan Kumar Tomar",
+  "affil": "IIT Patna",
+  "talk": "Mathematical Control Theory",
+  "photo": "nk-tomar.jpg",
+  "url": "https://scholar.google.co.in/citations?user=WHEUGkYAAAAJ&amp;hl=en"
+ },
+ "cp-singh": {
+  "name": "Prof. C. P. Singh",
+  "affil": "DTU",
+  "talk": "General Relativity and Cosmology",
+  "photo": "cp-singh.jpg",
+  "url": "https://dtu.ac.in/modules/faculty_profile_new/faculty_index.php?uname=cpsingh"
+ },
+ "dharmraja": {
+  "name": "Prof. S. Dharmraja",
+  "affil": "IIT Delhi",
+  "talk": "Stochastic Modeling, Statistical Data Analysis",
+  "photo": "dharmraja.jpg",
+  "url": "https://web.iitd.ac.in/~dharmar/"
+ },
+ "sanjeev-kumar-msdu": {
+  "name": "Prof. Sanjeev Kumar",
+  "affil": "MSD Azamgarh",
+  "talk": "Mathematical Modeling and Fuzzy Modeling",
+  "photo": "sanjeev-kumar-msdu.jpg",
+  "url": "https://msdu.ac.in/administration/vice-chancellor"
+ },
+ "anuradha-gupta": {
+  "name": "Prof. Anuradha Gupta",
+  "affil": "University of Delhi",
+  "talk": "Functional analysis, Operator theory",
+  "photo": "anuradha-gupta.jpg",
+  "url": "https://www.linkedin.com/in/anuradha-gupta-7ab305103/"
+ },
+ "prof-arvind-yadav": {
+  "name": "Prof. Arvind Yadav",
+  "affil": "University of Delhi",
+  "talk": "",
+  "photo": "arvind-yadav.jpg",
+  "url": ""
+ },
+ "sushant-ghosh": {
+  "name": "Prof. Sushant Ghosh",
+  "affil": "Jamia Millia Islamia",
+  "talk": "Astrophysics and rotating black holes",
+  "photo": "sushant-ghosh.jpg",
+  "url": "https://jmi.ac.in/upload/employeeresume/sghosh2.pdf"
+ },
+ "ameeya-kumar-nayak": {
+  "name": "Prof. Ameeya Kumar Nayak",
+  "affil": "IIT Roorkee",
+  "talk": "Fluid Dynamics",
+  "photo": "ameeya-kumar-nayak.jpg",
+  "url": "https://ma.iitr.ac.in/~MA/Ameeya"
+ },
+ "dr-arshad-khan": {
+  "name": "Prof. Arshad Khan",
+  "affil": "Jamia Millia Islamia",
+  "talk": "",
+  "photo": "",
+  "url": ""
+ },
+ "prof-r-k-mohanty": {
+  "name": "Prof. R. K. Mohanty",
+  "affil": "South Asian University",
+  "talk": "",
+  "photo": "rk-mohanty.jpg",
+  "url": ""
  }
+}
 };
 window.RAMA_DATA.rooms = {"ms1": "Room 002/8A", "ms2": "Room 003/8A", "ms3": "Room 102/8A", "ms4": "Room 103/8A", "ms5": "Room 110/8A", "ms6": "Room 206/8A", "ms7": "Room 215/5", "ms8": "Room 216/5", "ms9": "Room 217/5", "ms10": "Room 221/5", "ms11": "Room 222/5"};
 window.RAMA_DATA.talks = {

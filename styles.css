@@ -443,3 +443,9 @@ html.sch-lock{overflow:hidden}
 .ss-x>b:only-of-type{display:inline}
 .ss-aff{color:var(--paper-text-soft);font-style:normal;font-weight:400}
 .ss-badge.ss-mode-b{background:transparent;color:#1f6f8b;border:1px solid #1f6f8b;padding:0 .35rem}
+
+/* Speakers page: categories */
+.speakers-soon{text-align:center;color:var(--brass-light);font:500 1rem 'IBM Plex Mono',monospace;letter-spacing:.08em;text-transform:uppercase;margin:0;padding:1.2rem 0}
+.speakers-v2 .advisory-grid{grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:34px 28px}
+.speakers-v2 .advisory-grid .speaker-card{padding:14px 8px;border-top:1px solid var(--ink-line)}
+.speakers-v2 .speaker-photo .initials{font-size:2.4rem}
