@@ -6,7 +6,7 @@
 
    2) ROOMS: rooms: { "ms1": "Room 101, Block 8", ... }
 
-   3) TALKS: talks["ms1"]["22-pm"] = [ { time: "14:00–14:20", speaker: "Dr. A. Name", affil: "University", title: "Talk title", invited: true }, ... ]
+   3) TALKS: talks["ms1"]["22-pm"] = [ { time: "14:00–14:20", speaker: "Dr. A. Name", affil: "University", title: "Talk title", invited: true, mode: "online"|"offline" (only if different from the session) }, ... ]
       One entry per talk, in order. Block ids: 22-pm, 22-on, 23-am, 23-pm, 23-on, 24-am, 24-pm
       (on = online block, am/pm = offline). Symposium ids: ms1 … ms11 (same order as the Symposiums page).
       Anything left empty shows "to be announced". */
@@ -301,7 +301,7 @@ window.RAMA_DATA.talks = {
  "ms1": {
   "22-pm": [
    {
-    "speaker": "Dr. AKMAL RAZA",
+    "speaker": "Dr. Akmal Raza",
     "affil": "BIT Mesra Off campus Patna",
     "invited": true,
     "time": "14:00–14:20"
@@ -319,7 +319,7 @@ window.RAMA_DATA.talks = {
     "time": "14:40–14:50"
    },
    {
-    "speaker": "Drishti makhija",
+    "speaker": "Drishti Makhija",
     "affil": "Delhi Technological University",
     "title": "Numerical Study of Singularly Perturbed Convection-Diffusion and Reaction-Diffusion Problems Using Layer-Adapted Meshes",
     "time": "14:50–15:00"
@@ -345,7 +345,7 @@ window.RAMA_DATA.talks = {
     "time": "16:15–16:25"
    },
    {
-    "speaker": "BHUWNESH NAGAR",
+    "speaker": "Bhuwnesh Nagar",
     "affil": "School of Science and Technology, Vardhman Mahaveer Open University, Kota 324010, India",
     "title": "Stability Analysis with Dual Solution of Graphene-TiO₂-H₂O Hybrid Nanofluid Flow passing through Strectching/Shrinking Surface into Porous Medium",
     "time": "16:25–16:35"
@@ -401,29 +401,29 @@ window.RAMA_DATA.talks = {
     "time": "14:00–14:20"
    },
    {
-    "speaker": "Dr. JAY KISHORE SAHANI",
+    "speaker": "Dr. Jay Kishore Sahani",
     "invited": true,
     "time": "14:20–14:40"
    }
   ],
   "23-on": [
    {
-    "speaker": "Sonam Kumari Dhewa",
-    "affil": "School of Science and Technology, Vardhman Mahaveer Open University, Kota 324010",
-    "title": "Effects of Variable Viscosity and Thermal Conductivity on Heat Transfer and Thermal Radiation in MHD Hybrid Nanofluid Flow with Diverse Particle Shapes",
-    "time": "16:15–16:25"
+    "speaker": "Dr. Venu Gopal",
+    "affil": "Department of Mathematics, Zakir Husain Delhi College, University of Delhi",
+    "invited": true,
+    "time": "16:15–16:35"
    },
    {
     "speaker": "Sushila Asuram Suthar",
     "affil": "Oriental University, Indore",
     "title": "Computational Techniques for Singularly Perturbed Differential Equations with Turning Point and Discontinuous Source Term:A Systematic Survey(2019-2026)",
-    "time": "16:25–16:35"
+    "time": "16:35–16:45"
    },
    {
     "speaker": "Manish Gokani",
     "affil": "Department of Mathematics, Dr. Bhimrao Ambedkar University, Agra",
     "title": "Efficient Numerical Treatment of Coupled Singular Lane-Emden Systems via Chebyshev Collocation",
-    "time": "16:35–16:45"
+    "time": "16:45–16:55"
    }
   ]
  },
@@ -500,7 +500,7 @@ window.RAMA_DATA.talks = {
     "time": "17:05–17:15"
    },
    {
-    "speaker": "Bhitali kosik",
+    "speaker": "Bhitali Kosik",
     "affil": "Tezpur Univ, Assam",
     "title": "A Further Study of Polynomial over Finite Fields",
     "time": "17:15–17:25"
@@ -628,6 +628,11 @@ window.RAMA_DATA.talks = {
     "speaker": "Madan M Desai",
     "affil": "MSR, Bengaluru",
     "time": "10:00–10:10"
+   },
+   {
+    "speaker": "Dr. Gopal Dutt",
+    "affil": "BBAU, Lucknow",
+    "time": "10:10–10:20"
    }
   ]
  },
@@ -658,8 +663,8 @@ window.RAMA_DATA.talks = {
     "time": "14:50–15:00"
    },
    {
-    "speaker": "SANSKRITI JAIN",
-    "affil": "UNIVERSITY OF LUCKNOW",
+    "speaker": "Sanskriti Jain",
+    "affil": "University of Lucknow",
     "title": "Prey-Taxis Driven Turing Instability in a Herd-Forming Two-Strain Ecological Network",
     "time": "15:00–15:10"
    },
@@ -684,14 +689,14 @@ window.RAMA_DATA.talks = {
     "time": "16:25–16:35"
    },
    {
-    "speaker": "TUSHITAA NARAYAN OJHA",
+    "speaker": "Tushitaa Narayan Ojha",
     "affil": "University of Delhi",
     "title": "A Novel AI Framework for Lung and Colon Cancer Detection: Analyzing the Efficacy of Ensemble Methods in Histopathological Analysis",
     "time": "16:35–16:45"
    },
    {
     "speaker": "Jasmine Kaur",
-    "affil": "DEPARTMENT OF MATHEMATICS, CHANDIGARH UNIVERSITY, PUNJAB",
+    "affil": "Department of Mathematics, Chandigarh University, Punjab",
     "time": "16:45–16:55"
    }
   ],
@@ -724,7 +729,7 @@ window.RAMA_DATA.talks = {
  "ms4": {
   "22-pm": [
    {
-    "speaker": "Dr.Aradhana Narang",
+    "speaker": "Dr. Aradhana Narang",
     "affil": "BML Munjal University, Gurugram, India",
     "title": "Static and Dynamic Stability in Role Dependent Continuous Evolutionary Games",
     "time": "14:00–14:10"
@@ -754,8 +759,8 @@ window.RAMA_DATA.talks = {
   ],
   "22-on": [
    {
-    "speaker": "BHARTI KUNWAR",
-    "affil": "GOVIND VALLABH PANT UNIVERSITY OF AGRICULTURE AND TECHNOLOGY",
+    "speaker": "Bharti Kunwar",
+    "affil": "Govind Vallabh Pant University of Agriculture and Technology",
     "title": "Evidence-Theoretic Reliability Evaluation of Multi-State Phased Mission Systems with Common Bus Performance Sharing and Interacting Failure Mechanisms",
     "time": "16:15–16:25"
    },
@@ -771,7 +776,7 @@ window.RAMA_DATA.talks = {
     "time": "16:35–16:45"
    },
    {
-    "speaker": "POOJA SANKHLA",
+    "speaker": "Pooja Sankhla",
     "affil": "University Of Delhi",
     "title": "Quantum Cryptography for next- Generation Cybersecurity",
     "time": "16:45–16:55"
@@ -827,7 +832,7 @@ window.RAMA_DATA.talks = {
     "time": "10:00–10:10"
    },
    {
-    "speaker": "RANJIT BISWAL",
+    "speaker": "Ranjit Biswal",
     "affil": "Department of Mathematics, SRM Institute of Science and Technology, Delhi-NCR Campus, Ghaziabad, U.P. (INDIA)",
     "title": "An NHPP-Based Software Reliability Growth Model Using a Generalized Lomax Testing-Effort Function",
     "time": "10:10–10:20"
@@ -841,14 +846,14 @@ window.RAMA_DATA.talks = {
     "time": "14:00–14:10"
    },
    {
-    "speaker": "ALIYU MUHAMMAD KHALID",
-    "affil": "GOKUL GLOBAL UNIVERSITY",
+    "speaker": "Aliyu Muhammad Khalid",
+    "affil": "Gokul Global University",
     "time": "14:10–14:20"
    },
    {
     "speaker": "Neha Dhankhar",
     "affil": "LSR, DU, Delhi, India",
-    "title": "AN INTEGRATED ANALYTICAL FRAMEWORK FOR EMPLOYEE ATTRITION MODELLING",
+    "title": "An Integrated Analytical Framework for Employee Attrition Modelling",
     "time": "14:20–14:30"
    }
   ],
@@ -859,7 +864,7 @@ window.RAMA_DATA.talks = {
     "time": "16:15–16:25"
    },
    {
-    "speaker": "S.Sowmiya ,Dr.A.Usha",
+    "speaker": "S. Sowmiya, Dr. A. Usha",
     "affil": "Research Scholar, Department of Mathematics, PRIST Deemed to be University, Vallam, Thanjavur, Tamil Nadu, India.",
     "title": "Adaptive Fourier Spectral Regularisation for Noise -Robust MRI Reconstruction",
     "time": "16:25–16:35"
@@ -883,7 +888,7 @@ window.RAMA_DATA.talks = {
     "time": "16:55–17:05"
    },
    {
-    "speaker": "POOJA SANKHLA",
+    "speaker": "Pooja Sankhla",
     "affil": "University Of Delhi",
     "title": "Quantum Cryptography for next- Generation Cybersecurity",
     "time": "17:05–17:15"
@@ -920,7 +925,7 @@ window.RAMA_DATA.talks = {
     "time": "14:50–15:00"
    },
    {
-    "speaker": "Bhupendra kumar",
+    "speaker": "Bhupendra Kumar",
     "affil": "HNB Garhwal University, Srinagar Garhwal Uttarakhand",
     "title": "Free Vibration Analysis of Porous Functionally Graded Sandwich Beams on a Pasternak Elastic Foundation Using Timoshenko Beam Theory",
     "time": "15:00–15:10"
@@ -934,7 +939,7 @@ window.RAMA_DATA.talks = {
   ],
   "22-on": [
    {
-    "speaker": "Anil Kumar",
+    "speaker": "Nisha",
     "affil": "IMS Engineering College Ghaziabad UP India",
     "title": "Computational Simulation of Suspended Nanoparticle Blood Flow with Permeability Parameter Analysis under Optical Signal Transmission",
     "time": "16:15–16:25"
@@ -959,35 +964,35 @@ window.RAMA_DATA.talks = {
     "affil": "Chandigarh University",
     "title": "Reflection of Plane Waves in an Initially Stressed Nonlocal Thermoelastic Half-Space with Fractional Three-Phase-Lag Heat Conduction",
     "time": "16:55–17:05"
+   },
+   {
+    "speaker": "Sonam Kumari Dhewa",
+    "affil": "School of Science and Technology, Vardhman Mahaveer Open University, Kota 324010",
+    "title": "Effects of Variable Viscosity and Thermal Conductivity on Heat Transfer and Thermal Radiation in MHD Hybrid Nanofluid Flow with Diverse Particle Shapes",
+    "time": "17:05–17:15"
    }
   ],
   "23-am": [
    {
-    "speaker": "Dr. Venu Gopal",
-    "affil": "Department of Mathematics, Zakir Husain Delhi College, University of Delhi",
-    "invited": true,
-    "time": "09:30–09:50"
-   },
-   {
     "speaker": "Jahanvi",
     "affil": "NorthCap University, Gurugram",
-    "time": "09:50–10:00"
+    "time": "09:30–09:40"
    },
    {
     "speaker": "Mayuri Rodge",
     "affil": "VNIT Nagpur",
-    "time": "10:00–10:10"
+    "time": "09:40–09:50"
    },
    {
     "speaker": "Rachit Rawat",
     "affil": "UPES, Dehradun",
-    "time": "10:10–10:20"
+    "time": "09:50–10:00"
    },
    {
     "speaker": "Divya Khapra",
     "affil": "Department of Applied Sciences and Humanities, School of Eng and Tech, VIPS-TC, Delhi",
     "title": "Shock wave structure in carbon dioxide for different equation of state",
-    "time": "10:20–10:30"
+    "time": "10:00–10:10"
    }
   ]
  },
@@ -1006,8 +1011,8 @@ window.RAMA_DATA.talks = {
    },
    {
     "speaker": "Jatin Kumar",
-    "affil": "GURU KASHI UNIVERSITY, TALWANDI SABO(BATHINDA), PUNJAB",
-    "title": "A NOTE On nth-POWER m-PARANORMAL OPERATOR",
+    "affil": "Guru Kashi University, Talwandi Sabo (Bathinda), Punjab",
+    "title": "A Note on nth-Power m-Paranormal Operator",
     "time": "14:30–14:40"
    },
    {
@@ -1036,7 +1041,7 @@ window.RAMA_DATA.talks = {
    {
     "speaker": "Thuisem Shadang",
     "affil": "Department of Mathematics, Manipur University",
-    "title": "WEIGHTED COMPOSITION OPERATORS ON CARTAN DOMAINS OF TYPE IV VIA HUA DOMAINS",
+    "title": "Weighted Composition Operators on Cartan Domains of Type IV via Hua Domains",
     "time": "16:25–16:35"
    },
    {
@@ -1192,83 +1197,89 @@ window.RAMA_DATA.talks = {
    },
    {
     "speaker": "Govind Kumar",
-    "affil": "A Novel Laguerre Polynomial-Based Operational Matrix Method for Coupled Fractional Differential Equations",
+    "affil": "Bennett University",
+    "title": "A Novel Laguerre Polynomial-Based Operational Matrix Method for Coupled Fractional Differential Equations",
     "time": "16:35–16:45"
    }
   ],
   "23-am": [
    {
     "speaker": "Dr. Sumit Malik",
+    "affil": "Bennett University",
     "invited": true,
     "time": "09:30–09:50"
    },
    {
     "speaker": "Anshu",
-    "affil": "Controlled stabilization of unstable rotating drops in extensional forcing",
+    "affil": "Bennett University",
+    "title": "Controlled stabilization of unstable rotating drops in extensional forcing",
     "time": "09:50–10:00"
    },
    {
     "speaker": "Shivani Kumari",
-    "affil": "Constraints on hybrid model of viscous and variable generalized Chaplygin gas",
+    "title": "Constraints on hybrid model of viscous and variable generalized Chaplygin gas",
     "time": "10:00–10:10"
    },
    {
     "speaker": "Nitish Kumar Chaihan",
+    "affil": "Bennett University",
     "time": "10:10–10:20"
    },
    {
     "speaker": "Anjali",
-    "affil": "A Fractional-Order SHTRI Model for Rumor Dynamics with Social Reinforcement: Analysis and PINN-Based Validation",
+    "affil": "Bennett University",
+    "title": "A Fractional-Order SHTRI Model for Rumor Dynamics with Social Reinforcement: Analysis and PINN-Based Validation",
     "time": "10:20–10:30"
    }
   ],
   "23-pm": [
    {
     "speaker": "Prof. C. P. Singh",
+    "affil": "Delhi Technical University",
     "invited": true,
     "time": "14:00–14:20"
    },
    {
     "speaker": "Dr. Shaily",
-    "affil": "The Bayesian and ANN-PINN observations in Late-Time Cosmology",
+    "affil": "Bennett University",
     "invited": true,
     "time": "14:20–14:40"
    },
    {
     "speaker": "Vidhi Tayal",
-    "affil": "Constraining f (R, T ) = R + 2λT gravity with a parametrised effective equation of state: MCMC versus Nested Sampling",
+    "affil": "Bennett University",
+    "title": "Constraining f (R, T ) = R + 2λT gravity with a parametrised effective equation of state: MCMC versus Nested Sampling",
     "time": "14:40–14:50"
    },
    {
     "speaker": "Rohit Kumar",
-    "affil": "Cosmological Dynamics in Logarithmic Gravity with a Parameterized Deceleration Parameter",
+    "affil": "Bennett University",
+    "title": "Cosmological Dynamics in Logarithmic Gravity with a Parameterized Deceleration Parameter",
     "time": "14:50–15:00"
    },
    {
     "speaker": "Anirban Mohonta Ayon",
-    "affil": "Active Galactic Nuclei as Secondary Distance Indicators: Probing Cosmology Beyond the Supernova Redshift Range",
+    "title": "Active Galactic Nuclei as Secondary Distance Indicators: Probing Cosmology Beyond the Supernova Redshift Range",
     "time": "15:00–15:10"
-   },
-   {
-    "speaker": "Akhilesh Kumar",
-    "title": "Attendee",
-    "time": "15:10–15:20"
    }
   ],
   "23-on": [
    {
     "speaker": "Dr. Prachi Rohit Agrawal",
     "invited": true,
+    "mode": "offline",
     "time": "16:15–16:35"
    },
    {
     "speaker": "Simran Tanwar",
-    "affil": "Constraints on cosmological models in Rastall gravity through parametrization of deceleration parameter",
+    "title": "Constraints on cosmological models in Rastall gravity through parametrization of deceleration parameter",
+    "mode": "offline",
     "time": "16:35–16:45"
    },
    {
     "speaker": "Lokesh Chander",
-    "affil": "Observational Constraints on Power-Law Decaying Vacuum Energy with Adiabatic Particle Creation",
+    "title": "Observational Constraints on Power-Law Decaying Vacuum Energy with Adiabatic Particle Creation",
+    "mode": "offline",
     "time": "16:45–16:55"
    },
    {
@@ -1277,7 +1288,7 @@ window.RAMA_DATA.talks = {
    },
    {
     "speaker": "Sagar V. Soni",
-    "affil": "Compact star models in Einstein-Cartan gravity: The Finch-Skea Ansatz with spin-density effects",
+    "title": "Compact star models in Einstein-Cartan gravity: The Finch-Skea Ansatz with spin-density effects",
     "time": "17:05–17:15"
    }
   ],
@@ -1285,6 +1296,7 @@ window.RAMA_DATA.talks = {
    {
     "speaker": "Dr. Bhavneet Kaur",
     "invited": true,
+    "mode": "online",
     "time": "09:30–09:50"
    }
   ]
@@ -1309,14 +1321,14 @@ window.RAMA_DATA.talks = {
     "time": "14:20–14:30"
    },
    {
-    "speaker": "PRATIMA NEGI",
-    "affil": "RAM LAL ANAND COLLEGE, UNIVERSITY OF DELHI",
+    "speaker": "Pratima Negi",
+    "affil": "Ram Lal Anand College, University of Delhi",
     "time": "14:30–14:40"
    }
   ],
   "22-on": [
    {
-    "speaker": "JAYASHRI P",
+    "speaker": "Jayashri P",
     "affil": "Research Scholar, Department of Mathematics, School of Advanced Sciences, Vellore Institute of Technology, Chennai, India",
     "title": "An Integrated Sustainable EOQ Model for Fresh Agricultural Products with Eco-Friendly Packaging, Green Investment, Waste-Disposal Costs and Trade Credit",
     "time": "16:15–16:25"
@@ -1358,37 +1370,117 @@ window.RAMA_DATA.talks = {
    {
     "speaker": "Dr. Scindhiya Laxmi",
     "affil": "Department of Mathematics and Computing, IIT (ISM) Dhanbad",
-    "title": "Gradient-Based Optimization for Physics-Driven Neural Systems",
-    "time": "16:15–16:25"
+    "invited": true,
+    "time": "16:15–16:35"
    },
    {
     "speaker": "Raveena R",
     "affil": "Vellore Institute of Technology, Chennai",
     "title": "An Integrated Interval-Valued Intuitionistic Fuzzy ELECTRE-VIKOR Approach for Sustainable Pharmaceutical Supplier Selection",
-    "time": "16:25–16:35"
-   },
-   {
-    "speaker": "Sonal",
-    "affil": "PANIPAT INSTITUTE OF ENGINEERING & TECHNOLOGY",
-    "title": "A Population Learning Enhanced Jaya Algorithm for Economic Load Dispatch Problem",
     "time": "16:35–16:45"
    },
    {
-    "speaker": "SUCHETA NAYAK",
-    "affil": "UNIVERSITY OF DELHI",
-    "title": "A Data-Driven Framework for Financial forecasting: A Methodological Demonstration",
+    "speaker": "Sonal",
+    "affil": "Panipat Institute of Engineering & Technology",
+    "title": "A Population Learning Enhanced Jaya Algorithm for Economic Load Dispatch Problem",
     "time": "16:45–16:55"
+   },
+   {
+    "speaker": "Sucheta Nayak",
+    "affil": "University of Delhi",
+    "title": "A Data-Driven Framework for Financial forecasting: A Methodological Demonstration",
+    "time": "16:55–17:05"
    },
    {
     "speaker": "Gautam Singh",
     "affil": "Netaji Subhas University of Technology, New Delhi",
     "title": "A Hybrid Pseudo-Experimental Bayesian Framework for Multi-Response Optimization of Fiber Laser Welding of AA5754 Alloy",
-    "time": "16:55–17:05"
+    "time": "17:05–17:15"
    },
    {
     "speaker": "Uday Sharma",
     "affil": "Govt. P.G. College, Manila (Soban Singh Jeena University)",
+    "time": "17:15–17:25"
+   }
+  ]
+ },
+ "ms10": {
+  "23-on": [
+   {
+    "speaker": "Ms. Pinki Rani",
+    "affil": "Department of Mathematics, Gurugram University, Gurugram, Haryana, India",
+    "time": "16:15–16:25"
+   },
+   {
+    "speaker": "Ms. Anushikha Kumari",
+    "affil": "Electronics and Communication Engineering, Bharati Vidyapeeth's College of Engineering, New Delhi, India",
+    "title": "A Lightweight Blockchain Framework for Cross-Domain Security in Smart Cities: Unifying Drones, Autonomous Vehicles, and IoT Sensors",
+    "time": "16:25–16:35"
+   },
+   {
+    "speaker": "Mr. Nischay Bharija",
+    "affil": "Electronics and Communication Engineering, Bharati Vidyapeeth's College of Engineering, New Delhi, India",
+    "time": "16:35–16:45"
+   },
+   {
+    "speaker": "Dr. Shalabh Kumar Mishra",
+    "affil": "MMMUT, Gorakhpur",
+    "title": "Poster",
+    "time": "16:45–16:55"
+   },
+   {
+    "speaker": "Ms. Kshitiz Singh",
+    "affil": "National Institute of Technology Agartala",
+    "title": "A Novel Entropy-Based Decision-Making Framework for Sustainable WEEE Recycling Using Picture Fuzzy Sets",
+    "time": "16:55–17:05"
+   },
+   {
+    "speaker": "Ms. Pratibha Sharma",
+    "affil": "National Institute of Technology Hamirpur",
+    "title": "Knowledge Mapping of Ultrasound Image Segmentation with Deformable Models: A Network Analysis",
     "time": "17:05–17:15"
+   },
+   {
+    "speaker": "Mr. Vivek Kumar Gupta",
+    "affil": "Ph.D Scholar",
+    "title": "Generation and Propagation of SH Waves in a Pre-stressed Magnetoelastic Monoclinic Layered Structure Induced by Shearing Stress Discontinuity",
+    "time": "17:15–17:25"
+   },
+   {
+    "speaker": "Mr. Vinay",
+    "affil": "PhD Research Scholar, Department of Mathematics, Amity School of Applied Sciences, Amity University Haryana",
+    "title": "A Petri Net Framework for AI-Driven Healthcare Workflow Safety: Modeling, Simulation, and Cross-Platform Validation",
+    "time": "17:25–17:35"
+   }
+  ],
+  "24-am": [
+   {
+    "speaker": "Ms. Ramanpreet Kaur",
+    "affil": "J P University, Chapra Saran Bihar India",
+    "time": "09:30–09:40"
+   },
+   {
+    "speaker": "Dr. Shobha Mangal",
+    "affil": "JK Lashmipat University (IET), Jaipur",
+    "title": "HODIE scheme for a time-fractional regime switching European option pricing model",
+    "time": "09:40–09:50"
+   },
+   {
+    "speaker": "Mrs. S Vinitha",
+    "affil": "PRIST Deemed to be University Vallam Thanjavur",
+    "title": "A Dynamic Temporal Intuitionistic Fuzzy Graph-Based Decision Framework for Uncertainty Quantification and Explainable Artificial Intelligence",
+    "time": "09:50–10:00"
+   },
+   {
+    "speaker": "Dr. Meghna",
+    "affil": "Ram Lal Anand College, University of Delhi",
+    "time": "10:00–10:10"
+   },
+   {
+    "speaker": "Ms. Shweta Lather",
+    "affil": "Research Scholar, Department of Mathematics, Chandigarh University, India",
+    "title": "Novel Inequalities of Ostrowski Type Involving -Convexity and Modified Atangana-Baleanu Fractional Operators",
+    "time": "10:10–10:20"
    }
   ]
  },

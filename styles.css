@@ -442,3 +442,4 @@ html.sch-lock{overflow:hidden}
 .ss-inv .ss-x b{color:var(--ink)}
 .ss-x>b:only-of-type{display:inline}
 .ss-aff{color:var(--paper-text-soft);font-style:normal;font-weight:400}
+.ss-badge.ss-mode-b{background:transparent;color:#1f6f8b;border:1px solid #1f6f8b;padding:0 .35rem}
