@@ -449,3 +449,6 @@ html.sch-lock{overflow:hidden}
 .speakers-v2 .advisory-grid{grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:34px 28px}
 .speakers-v2 .advisory-grid .speaker-card{padding:14px 8px;border-top:1px solid var(--ink-line)}
 .speakers-v2 .speaker-photo .initials{font-size:2.4rem}
+
+/* Important dates: three cards */
+@media(min-width:861px){.important-dates-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
