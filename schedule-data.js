@@ -196,26 +196,12 @@ window.RAMA_DATA = {
   ]
  },
  "keynoteSpeakers": {
- "ana-maria-acu": {
-  "name": "Prof. Ana Maria Acu",
-  "affil": "Lucian Blaga University of Sibiu, Romania",
-  "talk": "Approximation Theory",
-  "photo": "ana-maria-acu.jpg",
-  "url": "https://scholar.google.com/citations?user=Q3ssLvUAAAAJ&amp;hl=ro"
- },
  "naim-latif-braha": {
   "name": "Prof. Naim Latif Braha",
   "affil": "University of Prishtina, Kosovo",
   "talk": "Approximate Theory, Polynomial Operators and Applications",
   "photo": "naim-latif-braha.jpg",
   "url": "https://www.researchgate.net/profile/Naim-Braha-2"
- },
- "mahesh-c-joshi": {
-  "name": "Prof. Mahesh C. Joshi",
-  "affil": "Kumaun University, Nainital",
-  "talk": "Geometry and Topology",
-  "photo": "mahesh-c-joshi.jpg",
-  "url": "https://www.kunainital.ac.in/faculties/faculty-of-science/mathematics-department"
  },
  "rajesh-pandey": {
   "name": "Prof. Rajesh Kumar Pandey",
@@ -252,33 +238,12 @@ window.RAMA_DATA = {
   "photo": "sanjeev-singh.jpg",
   "url": "https://people.iiti.ac.in/~snjvsngh/"
  },
- "nk-tomar": {
-  "name": "Prof. Nutan Kumar Tomar",
-  "affil": "IIT Patna",
-  "talk": "Mathematical Control Theory",
-  "photo": "nk-tomar.jpg",
-  "url": "https://scholar.google.co.in/citations?user=WHEUGkYAAAAJ&amp;hl=en"
- },
  "cp-singh": {
   "name": "Prof. C. P. Singh",
   "affil": "DTU",
   "talk": "General Relativity and Cosmology",
   "photo": "cp-singh.jpg",
   "url": "https://dtu.ac.in/modules/faculty_profile_new/faculty_index.php?uname=cpsingh"
- },
- "dharmraja": {
-  "name": "Prof. S. Dharmraja",
-  "affil": "IIT Delhi",
-  "talk": "Stochastic Modeling, Statistical Data Analysis",
-  "photo": "dharmraja.jpg",
-  "url": "https://web.iitd.ac.in/~dharmar/"
- },
- "sanjeev-kumar-msdu": {
-  "name": "Prof. Sanjeev Kumar",
-  "affil": "MSD Azamgarh",
-  "talk": "Mathematical Modeling and Fuzzy Modeling",
-  "photo": "sanjeev-kumar-msdu.jpg",
-  "url": "https://msdu.ac.in/administration/vice-chancellor"
  },
  "anuradha-gupta": {
   "name": "Prof. Anuradha Gupta",
@@ -291,7 +256,7 @@ window.RAMA_DATA = {
   "name": "Prof. Arvind Yadav",
   "affil": "University of Delhi",
   "talk": "",
-  "photo": "arvind-yadav.jpg",
+  "photo": "",
   "url": ""
  },
  "sushant-ghosh": {
@@ -309,17 +274,45 @@ window.RAMA_DATA = {
   "url": "https://ma.iitr.ac.in/~MA/Ameeya"
  },
  "dr-arshad-khan": {
-  "name": "Prof. Arshad Khan",
+  "name": "Dr. Arshad Khan",
   "affil": "Jamia Millia Islamia",
   "talk": "",
   "photo": "",
   "url": ""
  },
- "prof-r-k-mohanty": {
-  "name": "Prof. R. K. Mohanty",
-  "affil": "South Asian University",
+ "prasit-cholamjiak": {
+  "name": "Prof. Prasit Cholamjiak",
+  "affil": "University of Phayao, Thailand",
   "talk": "",
-  "photo": "rk-mohanty.jpg",
+  "photo": "prasit-cholamjiak.jpg",
+  "url": ""
+ },
+ "santosh-kumar": {
+  "name": "Prof. Santosh Kumar",
+  "affil": "North Eastern Hill University",
+  "talk": "",
+  "photo": "santosh-kumar.jpg",
+  "url": ""
+ },
+ "rashmi-bhardwaj": {
+  "name": "Prof. Rashmi Bhardwaj",
+  "affil": "GGSIPU",
+  "talk": "",
+  "photo": "rashmi-bhardwaj.jpg",
+  "url": ""
+ },
+ "shalini-gupta": {
+  "name": "Dr. Shalini Gupta",
+  "affil": "Himachal Pradesh University",
+  "talk": "",
+  "photo": "",
+  "url": ""
+ },
+ "muslim-malik": {
+  "name": "Prof. Muslim Malik",
+  "affil": "IIT Mandi",
+  "talk": "",
+  "photo": "muslim-malik.jpg",
   "url": ""
  }
 }
