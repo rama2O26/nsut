@@ -460,3 +460,11 @@ html.sch-lock{overflow:hidden}
 .sch-dialog .sch-kn-card img{width:64px;height:64px}
 .sch-kn-ph{flex:none;width:64px;height:64px;border-radius:50%;display:grid;place-items:center;background:var(--ink);color:var(--brass-light);border:3px solid var(--brass);font:500 1.3rem 'Fraunces',serif}
 .sch-kn-tba{opacity:.8;border-left-color:var(--rule)!important}
+.speaker-grid.invited-grid{grid-template-columns:repeat(8,minmax(0,1fr));gap:22px 14px}
+.invited-grid .speaker-photo{margin-bottom:9px}
+.invited-grid .speaker-photo .initials{font-size:1.3rem}
+.invited-grid .speaker-card h4{font-size:13px;line-height:1.25;margin-bottom:3px}
+.invited-grid .speaker-card .affil{font-size:9.5px;line-height:1.35;margin-bottom:0;letter-spacing:.02em}
+@media(max-width:1100px){.speaker-grid.invited-grid{grid-template-columns:repeat(6,minmax(0,1fr))}}
+@media(max-width:760px){.speaker-grid.invited-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:520px){.speaker-grid.invited-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:18px 10px}}
