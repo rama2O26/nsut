@@ -1,6 +1,6 @@
 /* RAM&A 2026 — schedule data. This is the ONLY file to edit when the programme is finalised.
 
-   1) KEYNOTES: set each slot to a speaker id from keynoteSpeakers, e.g.  "22-1": "sanjeev-singh"
+   1) KEYNOTES: slot 1 = plenary (one id); slots 2 and 3 = keynote talks, a list of 3 ids (null = to be announced). Set each slot to a speaker id from keynoteSpeakers, e.g.  "22-1": "sanjeev-singh"
       (slot "22-1" = Tue 22 Dec, Keynote 1). Name, affiliation, talk title and photo come from keynoteSpeakers.
       A speaker's talk title can be edited in keynoteSpeakers[...].talk (also add .abstract if wanted).
 
@@ -171,15 +171,39 @@ window.RAMA_DATA = {
   }
  },
  "keynoteSlots": {
-  "22-1": null,
-  "22-2": null,
-  "22-3": null,
-  "23-1": null,
-  "23-2": null,
-  "23-3": null,
-  "24-1": null,
-  "24-2": null,
-  "24-3": null
+  "22-1": "tanvi-jain",
+  "23-1": "dharmraja",
+  "24-1": "watcharaporn-cholamjiak",
+  "22-2": [
+   "rashmi-bhardwaj",
+   "rajesh-pandey",
+   "santosh-kumar"
+  ],
+  "22-3": [
+   "sanjeev-singh",
+   null,
+   null
+  ],
+  "23-2": [
+   "prof-arvind-yadav",
+   "dr-arshad-khan",
+   "anuradha-gupta"
+  ],
+  "23-3": [
+   "ram-jiwari",
+   "prasit-cholamjiak",
+   "sanjeev-malik"
+  ],
+  "24-2": [
+   "naim-latif-braha",
+   "sushant-ghosh",
+   "ameeya-kumar-nayak"
+  ],
+  "24-3": [
+   "cp-singh",
+   "muslim-malik",
+   null
+  ]
  },
  "keynoteTimes": {
   "1": [
@@ -196,59 +220,62 @@ window.RAMA_DATA = {
   ]
  },
  "keynoteSpeakers": {
+ "tanvi-jain": {"name":"Prof. Tanvi Jain","affil":"IIT Delhi","talk":"","photo":"","url":""},
+ "dharmraja": {"name":"Prof. S. Dharmraja","affil":"IIT Delhi","talk":"","photo":"dharmraja.jpg","url":""},
+ "watcharaporn-cholamjiak": {"name":"Prof. Watcharaporn Cholamjiak","affil":"University of Phayao, Thailand","talk":"","photo":"watcharaporn-cholamjiak.jpg","url":""},
  "naim-latif-braha": {
   "name": "Prof. Naim Latif Braha",
   "affil": "University of Prishtina, Kosovo",
-  "talk": "Approximate Theory, Polynomial Operators and Applications",
+  "talk": "",
   "photo": "naim-latif-braha.jpg",
   "url": "https://www.researchgate.net/profile/Naim-Braha-2"
  },
  "rajesh-pandey": {
   "name": "Prof. Rajesh Kumar Pandey",
   "affil": "IIT (BHU) Varanasi",
-  "talk": "Numerical Analysis and Fractional PDEs",
+  "talk": "",
   "photo": "rajesh-pandey.jpg",
   "url": "https://iitbhu.ac.in/dept/mat/people/rkpandeymat"
  },
  "ram-jiwari": {
   "name": "Prof. Ram Jiwari",
   "affil": "IIT Roorkee",
-  "talk": "Numerical Analysis and Wavelet Analysis",
+  "talk": "",
   "photo": "ram-jiwari.jpg",
   "url": "https://iitr.ac.in/Departments/Mathematics%20Department/People/Faculty/100664.html"
  },
  "sanjeev-malik": {
   "name": "Prof. Sanjeev Kumar Malik",
   "affil": "IIT Roorkee",
-  "talk": "Machine Learning",
+  "talk": "",
   "photo": "sanjeev-malik.jpg",
   "url": "https://www.iitr.ac.in/~MA/Malikfma"
  },
  "sandeep-kumar-shukla": {
   "name": "Prof. Sandeep Kumar Shukla",
   "affil": "IIIT Hyderabad",
-  "talk": "Cyber Security, Embedded Systems",
+  "talk": "",
   "photo": "sandeep-kumar-shukla.jpg",
   "url": "https://www.iiit.ac.in/faculty/sandeep-kumar-shukla/"
  },
  "sanjeev-singh": {
   "name": "Prof. Sanjeev Singh",
   "affil": "IIT Indore",
-  "talk": "Special Functions",
+  "talk": "",
   "photo": "sanjeev-singh.jpg",
   "url": "https://people.iiti.ac.in/~snjvsngh/"
  },
  "cp-singh": {
   "name": "Prof. C. P. Singh",
   "affil": "DTU",
-  "talk": "General Relativity and Cosmology",
+  "talk": "",
   "photo": "cp-singh.jpg",
   "url": "https://dtu.ac.in/modules/faculty_profile_new/faculty_index.php?uname=cpsingh"
  },
  "anuradha-gupta": {
   "name": "Prof. Anuradha Gupta",
   "affil": "University of Delhi",
-  "talk": "Functional analysis, Operator theory",
+  "talk": "",
   "photo": "anuradha-gupta.jpg",
   "url": "https://www.linkedin.com/in/anuradha-gupta-7ab305103/"
  },
@@ -262,14 +289,14 @@ window.RAMA_DATA = {
  "sushant-ghosh": {
   "name": "Prof. Sushant Ghosh",
   "affil": "Jamia Millia Islamia",
-  "talk": "Astrophysics and rotating black holes",
+  "talk": "",
   "photo": "sushant-ghosh.jpg",
   "url": "https://jmi.ac.in/upload/employeeresume/sghosh2.pdf"
  },
  "ameeya-kumar-nayak": {
   "name": "Prof. Ameeya Kumar Nayak",
   "affil": "IIT Roorkee",
-  "talk": "Fluid Dynamics",
+  "talk": "",
   "photo": "ameeya-kumar-nayak.jpg",
   "url": "https://ma.iitr.ac.in/~MA/Ameeya"
  },

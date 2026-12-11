@@ -35,16 +35,22 @@ function ensureDialog(){
 }
 function open(html,from){var d=ensureDialog();document.getElementById('sch-dlg-body').innerHTML=html;d._from=from;document.documentElement.classList.add('sch-lock');if(d.showModal)d.showModal();else d.setAttribute('open','');d.querySelector('.sch-dlg-in').scrollTop=0;}
 var DAYN={'22':'Tuesday 22 December','23':'Wednesday 23 December','24':'Thursday 24 December'};
+function spCard(sp,big){
+  if(!sp) return '<div class="sch-kn-card sch-kn-tba"><span class="sch-kn-ph">?</span><div><h3 class="sch-kn-name">Speaker to be announced</h3><p class="sch-kn-aff">Not yet confirmed</p></div></div>';
+  var ph=sp.photo?'<img src="'+esc(sp.photo)+'" alt="'+esc(sp.name)+'" width="96" height="96">':'<span class="sch-kn-ph">'+esc((sp.name||'').replace(/^(Prof|Dr)\.\s*/,'').replace(/\./g,' ').split(/\s+/).filter(Boolean).map(function(w,i,a){return (i===0||i===a.length-1)?w[0]:'';}).join(''))+'</span>';
+  var nm=sp.url?'<a href="'+esc(sp.url)+'" target="_blank" rel="noopener">'+esc(sp.name)+'</a>':esc(sp.name);
+  return '<div class="sch-kn-card">'+ph+'<div><h3 class="sch-kn-name">'+nm+'</h3><p class="sch-kn-aff">'+esc(sp.affil)+'</p>'+(sp.talk?'<p class="sch-kn-talk">'+esc(sp.talk)+'</p>':'')+'</div></div>';
+}
 function keynote(day,slot,from){
-  var id=(D.keynoteSlots||{})[day+'-'+slot],sp=id&&D.keynoteSpeakers[id],t=D.keynoteTimes[slot],h;
-  h='<p class="sch-dlg-kick">'+(slot==1?'Plenary Talk':'Keynote talk · parallel session '+(slot-1))+' · '+DAYN[day]+' · '+t[0]+'–'+t[1]+'</p>';
-  if(sp){
-    h+='<div class="sch-kn-card">'+(sp.photo?'<img src="'+esc(sp.photo)+'" alt="'+esc(sp.name)+'" width="120" height="120">':'')+'<div><h2 id="sch-dlg-title">'+(sp.url?'<a href="'+esc(sp.url)+'" target="_blank" rel="noopener">'+esc(sp.name)+'</a>':esc(sp.name))+'</h2><p class="sch-kn-aff">'+esc(sp.affil)+'</p></div></div>'+
-       '<h3 class="sch-dlg-h">Title of talk</h3><p class="sch-kn-talk">'+(sp.talk?esc(sp.talk):'To be announced')+'</p>'+(sp.abstract?'<p>'+esc(sp.abstract)+'</p>':'');
-  } else {
-    h+='<h2 id="sch-dlg-title">Speaker to be announced</h2><p class="sch-kn-aff">Speaker, affiliation and talk title for this lecture will be published here shortly.</p>';
-  }
-  h+='<p class="sch-dlg-foot"><a href="speakers.html">See all keynote speakers →</a></p>';
+  var v=(D.keynoteSlots||{})[day+'-'+slot],t=D.keynoteTimes[slot],h,list=Array.isArray(v);
+  var kick=slot==1?'Plenary Talk':'Keynote talks · 3 parallel sessions';
+  h='<p class="sch-dlg-kick">'+kick+' · '+DAYN[day]+' · '+t[0]+'–'+t[1]+'</p><h2 id="sch-dlg-title">'+(slot==1?'Plenary speaker':'Keynote speakers')+'</h2>';
+  if(list){
+    h+='<div class="sch-kn-list">';
+    for(var i=0;i<3;i++) h+=spCard(v[i]?D.keynoteSpeakers[v[i]]:null);
+    h+='</div>';
+  } else h+='<div class="sch-kn-list">'+spCard(v?D.keynoteSpeakers[v]:null)+'</div>';
+  h+='<p class="sch-dlg-foot"><a href="speakers.html">See all speakers →</a></p>';
   open(h,from);
 }
 function block(blk,from){
