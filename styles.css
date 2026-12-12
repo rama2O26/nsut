@@ -451,7 +451,6 @@ html.sch-lock{overflow:hidden}
 .speakers-v2 .speaker-photo .initials{font-size:2.4rem}
 
 /* Important dates: three cards */
-@media(min-width:861px){.important-dates-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
 .sch-kn-list{display:grid;gap:.7rem;margin:.6rem 0 0}
 .sch-dialog .sch-kn-card{margin:0;padding:.6rem .7rem;background:#fff;border:1px solid var(--rule);border-left:4px solid #d9730d}
 .sch-kn-name{font:600 1.05rem/1.25 'Fraunces',serif;color:var(--ink);margin:0}
