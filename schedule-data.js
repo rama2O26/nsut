@@ -220,7 +220,7 @@ window.RAMA_DATA = {
   ]
  },
  "keynoteSpeakers": {
- "tanvi-jain": {"name":"Prof. Tanvi Jain","affil":"IIT Delhi","talk":"","photo":"","url":""},
+ "tanvi-jain": {"name":"Prof. Tanvi Jain","affil":"IIT Delhi","talk":"","photo":"inv-tanvi-jain.jpg","url":""},
  "dharmraja": {"name":"Prof. S. Dharmraja","affil":"IIT Delhi","talk":"","photo":"dharmraja.jpg","url":""},
  "watcharaporn-cholamjiak": {"name":"Prof. Watcharaporn Cholamjiak","affil":"University of Phayao, Thailand","talk":"","photo":"watcharaporn-cholamjiak.jpg","url":""},
  "naim-latif-braha": {
