@@ -174,36 +174,12 @@ window.RAMA_DATA = {
   "22-1": "tanvi-jain",
   "23-1": "watcharaporn-cholamjiak",
   "24-1": "dharmraja",
-  "22-2": [
-   "rashmi-bhardwaj",
-   "rajesh-pandey",
-   "santosh-kumar"
-  ],
-  "22-3": [
-   "sanjeev-singh",
-   null,
-   null
-  ],
-  "23-2": [
-   "prof-arvind-yadav",
-   "dr-arshad-khan",
-   "anuradha-gupta"
-  ],
-  "23-3": [
-   "ram-jiwari",
-   "prasit-cholamjiak",
-   "sanjeev-malik"
-  ],
-  "24-2": [
-   "naim-latif-braha",
-   "sushant-ghosh",
-   "ameeya-kumar-nayak"
-  ],
-  "24-3": [
-   "cp-singh",
-   "muslim-malik",
-   null
-  ]
+  "22-2": ["rashmi-bhardwaj", null, null],
+  "22-3": ["sanjeev-singh", null, null],
+  "23-2": ["prof-arvind-yadav", "dr-arshad-khan", "anuradha-gupta"],
+  "23-3": ["ram-jiwari", "sanjeev-malik", "prasit-cholamjiak"],
+  "24-2": ["sushant-ghosh", "ameeya-kumar-nayak", null],
+  "24-3": ["rajesh-pandey", "cp-singh", null]
  },
  "keynoteTimes": {
   "1": [
@@ -301,7 +277,7 @@ window.RAMA_DATA = {
   "url": "https://ma.iitr.ac.in/~MA/Ameeya"
  },
  "dr-arshad-khan": {
-  "name": "Dr. Arshad Khan",
+  "name": "Prof. Arshad Khan",
   "affil": "Jamia Millia Islamia",
   "talk": "",
   "photo": "",
