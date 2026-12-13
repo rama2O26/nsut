@@ -174,12 +174,12 @@ window.RAMA_DATA = {
   "22-1": "tanvi-jain",
   "23-1": "watcharaporn-cholamjiak",
   "24-1": "dharmraja",
-  "22-2": ["rashmi-bhardwaj", null, null],
-  "22-3": ["sanjeev-singh", null, null],
-  "23-2": ["prof-arvind-yadav", "dr-arshad-khan", "anuradha-gupta"],
-  "23-3": ["ram-jiwari", "sanjeev-malik", "prasit-cholamjiak"],
-  "24-2": ["sushant-ghosh", "ameeya-kumar-nayak", null],
-  "24-3": ["rajesh-pandey", "cp-singh", null]
+  "22-2": ["rashmi-bhardwaj", "ranjana-jain", "rajesh-pandey"],
+  "22-3": ["sanjeev-singh", "santosh-kumar", null],
+  "23-2": ["prof-arvind-yadav", "dr-arshad-khan", {"id": "anuradha-gupta", "online": true}],
+  "23-3": ["ram-jiwari", "prasit-cholamjiak", "sanjeev-malik"],
+  "24-2": [{"id": "naim-latif-braha", "online": true}, "sushant-ghosh", {"id": "shalini-gupta", "online": true}],
+  "24-3": ["ameeya-kumar-nayak", "cp-singh", "muslim-malik"]
  },
  "keynoteTimes": {
   "1": [
@@ -196,6 +196,7 @@ window.RAMA_DATA = {
   ]
  },
  "keynoteSpeakers": {
+ "ranjana-jain": {"name":"Prof. Ranjana Jain","affil":"Delhi University","talk":"","photo":"","url":""},
  "tanvi-jain": {"name":"Prof. Tanvi Jain","affil":"IIT Delhi","talk":"","photo":"inv-tanvi-jain.jpg","url":""},
  "dharmraja": {"name":"Prof. S. Dharmraja","affil":"IIT Delhi","talk":"","photo":"dharmraja.jpg","url":""},
  "watcharaporn-cholamjiak": {"name":"Prof. Watcharaporn Cholamjiak","affil":"University of Phayao, Thailand","talk":"","photo":"watcharaporn-cholamjiak.jpg","url":""},

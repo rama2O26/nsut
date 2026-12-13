@@ -35,11 +35,11 @@ function ensureDialog(){
 }
 function open(html,from){var d=ensureDialog();document.getElementById('sch-dlg-body').innerHTML=html;d._from=from;document.documentElement.classList.add('sch-lock');if(d.showModal)d.showModal();else d.setAttribute('open','');d.querySelector('.sch-dlg-in').scrollTop=0;}
 var DAYN={'22':'Tuesday 22 December','23':'Wednesday 23 December','24':'Thursday 24 December'};
-function spCard(sp,big){
+function spCard(sp,on){
   if(!sp) return '<div class="sch-kn-card sch-kn-tba"><span class="sch-kn-ph">?</span><div><h3 class="sch-kn-name">Speaker to be announced</h3><p class="sch-kn-aff">Not yet confirmed</p></div></div>';
   var ph=sp.photo?'<img src="'+esc(sp.photo)+'" alt="'+esc(sp.name)+'" width="96" height="96">':'<span class="sch-kn-ph">'+esc((sp.name||'').replace(/^(Prof|Dr)\.\s*/,'').replace(/\./g,' ').split(/\s+/).filter(Boolean).map(function(w,i,a){return (i===0||i===a.length-1)?w[0]:'';}).join(''))+'</span>';
   var nm=sp.url?'<a href="'+esc(sp.url)+'" target="_blank" rel="noopener">'+esc(sp.name)+'</a>':esc(sp.name);
-  return '<div class="sch-kn-card">'+ph+'<div><h3 class="sch-kn-name">'+nm+'</h3><p class="sch-kn-aff">'+esc(sp.affil)+'</p>'+(sp.talk?'<p class="sch-kn-talk">'+esc(sp.talk)+'</p>':'')+'</div></div>';
+  return '<div class="sch-kn-card">'+ph+'<div><h3 class="sch-kn-name">'+nm+(on?' <span class="ss-badge ss-mode-b">Online</span>':'')+'</h3><p class="sch-kn-aff">'+esc(sp.affil)+'</p>'+(sp.talk?'<p class="sch-kn-talk">'+esc(sp.talk)+'</p>':'')+'</div></div>';
 }
 function keynote(day,slot,from){
   var v=(D.keynoteSlots||{})[day+'-'+slot],t=D.keynoteTimes[slot],h,list=Array.isArray(v);
@@ -47,7 +47,7 @@ function keynote(day,slot,from){
   h='<p class="sch-dlg-kick">'+kick+' · '+DAYN[day]+' · '+t[0]+'–'+t[1]+'</p><h2 id="sch-dlg-title">'+(slot==1?'Plenary speaker':'Keynote speakers')+'</h2>';
   if(list){
     h+='<div class="sch-kn-list">';
-    for(var i=0;i<3;i++) h+=spCard(v[i]?D.keynoteSpeakers[v[i]]:null);
+    for(var i=0;i<3;i++){var e=v[i],id=e&&typeof e==='object'?e.id:e;h+=spCard(id?D.keynoteSpeakers[id]:null,e&&e.online);}
     h+='</div>';
   } else h+='<div class="sch-kn-list">'+spCard(v?D.keynoteSpeakers[v]:null)+'</div>';
   h+='<p class="sch-dlg-foot"><a href="speakers.html">See all speakers →</a></p>';
