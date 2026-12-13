@@ -467,3 +467,13 @@ html.sch-lock{overflow:hidden}
 @media(max-width:1100px){.speaker-grid.invited-grid{grid-template-columns:repeat(6,minmax(0,1fr))}}
 @media(max-width:760px){.speaker-grid.invited-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
 @media(max-width:520px){.speaker-grid.invited-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:18px 10px}}
+@media(max-width:700px){
+.speakers-v2 .speaker-grid.plenary-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:20px 8px}
+.plenary-grid .speaker-photo{width:92px;height:92px;max-width:100%}
+.plenary-grid .speaker-photo .initials{font-size:1.4rem}
+.plenary-grid .speaker-card h4{font-size:12.5px;line-height:1.25}
+.plenary-grid .speaker-card .affil{font-size:10px;line-height:1.3}
+.speakers-v2 .speaker-grid.advisory-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 12px}
+.advisory-grid .speaker-card h4{font-size:13.5px;line-height:1.3}
+.advisory-grid .speaker-card .affil{font-size:10.5px;line-height:1.35}
+}
