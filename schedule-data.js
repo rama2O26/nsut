@@ -281,7 +281,7 @@ window.RAMA_DATA = {
   "name": "Prof. Arshad Khan",
   "affil": "Jamia Millia Islamia",
   "talk": "",
-  "photo": "",
+  "photo": "arshad-khan.jpg",
   "url": ""
  },
  "prasit-cholamjiak": {
@@ -309,7 +309,7 @@ window.RAMA_DATA = {
   "name": "Dr. Shalini Gupta",
   "affil": "Himachal Pradesh University",
   "talk": "",
-  "photo": "",
+  "photo": "shalini-gupta.jpg",
   "url": ""
  },
  "muslim-malik": {
