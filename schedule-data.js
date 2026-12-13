@@ -172,8 +172,8 @@ window.RAMA_DATA = {
  },
  "keynoteSlots": {
   "22-1": "tanvi-jain",
-  "23-1": "dharmraja",
-  "24-1": "watcharaporn-cholamjiak",
+  "23-1": "watcharaporn-cholamjiak",
+  "24-1": "dharmraja",
   "22-2": [
    "rashmi-bhardwaj",
    "rajesh-pandey",
