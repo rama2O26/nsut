@@ -39,7 +39,7 @@ function spCard(sp,on){
   if(!sp) return '<div class="sch-kn-card sch-kn-tba"><span class="sch-kn-ph">?</span><div><h3 class="sch-kn-name">Speaker to be announced</h3><p class="sch-kn-aff">Not yet confirmed</p></div></div>';
   var ph=sp.photo?'<img src="'+esc(sp.photo)+'" alt="'+esc(sp.name)+'" width="96" height="96">':'<span class="sch-kn-ph">'+esc((sp.name||'').replace(/^(Prof|Dr)\.\s*/,'').replace(/\./g,' ').split(/\s+/).filter(Boolean).map(function(w,i,a){return (i===0||i===a.length-1)?w[0]:'';}).join(''))+'</span>';
   var nm=sp.url?'<a href="'+esc(sp.url)+'" target="_blank" rel="noopener">'+esc(sp.name)+'</a>':esc(sp.name);
-  return '<div class="sch-kn-card">'+ph+'<div><h3 class="sch-kn-name">'+nm+(on?' <span class="ss-badge ss-mode-b">Online</span>':'')+'</h3><p class="sch-kn-aff">'+esc(sp.affil)+'</p>'+(sp.talk?'<p class="sch-kn-talk">'+esc(sp.talk)+'</p>':'')+'</div></div>';
+  return '<div class="sch-kn-card'+(sp.wis?' sch-wis':'')+'">'+ph+'<div><h3 class="sch-kn-name">'+nm+(on?' <span class="ss-badge ss-mode-b">Online</span>':'')+'</h3><p class="sch-kn-aff">'+esc(sp.affil)+'</p>'+(sp.wis?'<p class="sch-wis-tag">Celebrating Women in STEM</p>':'')+(sp.talk?'<p class="sch-kn-talk">'+esc(sp.talk)+'</p>':'')+'</div></div>';
 }
 function keynote(day,slot,from){
   var v=(D.keynoteSlots||{})[day+'-'+slot],t=D.keynoteTimes[slot],h,list=Array.isArray(v);
