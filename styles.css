@@ -527,3 +527,9 @@ html.sch-lock{overflow:hidden}
 .plenary-grid .wis-tag::before{width:auto!important;background:none!important;left:24%;right:23%;top:-4px;height:18px}
 .plenary-grid .wis-tag::after{top:14px}
 @media(max-width:700px){.plenary-grid .wis-tag::before{top:-2px;height:16px}.plenary-grid .wis-tag::after{top:14px;height:12px}}
+.sch-linkbox{margin:1rem 0 .4rem;padding:1.2rem 1.3rem;border:1px solid var(--rule);border-left:4px solid var(--brass);background:#fff;text-align:center}
+.sch-linkbox p{margin:0 0 .9rem;color:var(--paper-text);line-height:1.55}
+.sch-linkbox .sch-linkbtn{display:inline-block}
+#ss-list .sch-linkbox{max-width:680px;margin:2rem auto;padding:1.8rem 1.5rem;background:var(--vellum);color:var(--paper-text)}
+.sch-linkbox .sch-linkbtn{background:var(--ink);color:var(--vellum)!important;border:1px solid var(--ink);padding:.75rem 1.4rem;font:600 .8rem 'IBM Plex Mono',monospace;letter-spacing:.1em;text-transform:uppercase;text-decoration:none;border-radius:2px}
+.sch-linkbox .sch-linkbtn:hover{background:var(--brass);border-color:var(--brass);color:var(--ink)!important}

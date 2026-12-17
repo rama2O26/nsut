@@ -53,8 +53,10 @@ function keynote(day,slot,from){
   h+='<p class="sch-dlg-foot"><a href="speakers.html">See all speakers →</a></p>';
   open(h,from);
 }
+function linkBox(){var u=D.scheduleLink;return '<div class="sch-linkbox"><p>The detailed schedule of contributory talks and online presentations, symposium by symposium, is available in the document below.</p><a class="btn sch-linkbtn" href="'+esc(u)+'" target="_blank" rel="noopener">View contributory talk schedule \u2197</a></div>';}
 function block(blk,from){
-  var b=D.blocks[blk],h='<p class="sch-dlg-kick">'+esc(b.date)+' · '+b.start+'–'+b.end+' · '+(b.mode==='online'?'Online':'In person')+'</p><h2 id="sch-dlg-title">'+(b.mode==='online'?'Online Presentations':'Contributed Talks')+': parallel sessions</h2><p class="sch-dlg-sub">Select a symposium to see its full schedule. Expand a row to preview its talks.</p><p class="sch-tent">Tentative schedule · subject to change</p><div class="sch-sym-grid">';
+  var b=D.blocks[blk],h='<p class="sch-dlg-kick">'+esc(b.date)+' · '+b.start+'–'+b.end+' · '+(b.mode==='online'?'Online':'In person')+'</p><h2 id="sch-dlg-title">'+(b.mode==='online'?'Online Presentations':'Contributed Talks')+': parallel sessions</h2>'+(D.scheduleLink?linkBox():'<p class="sch-dlg-sub">Select a symposium to see its full schedule. Expand a row to preview its talks.</p><p class="sch-tent">Tentative schedule · subject to change</p><div class="sch-sym-grid">');
+  if(D.scheduleLink){open(h,from);return;}
   D.symposia.forEach(function(s){
     var r=roomOf(s.id);
     h+='<details class="sch-sym"><summary><span class="sch-sym-no">MS'+s.no+'</span><a href="symposium-schedule.html#'+s.id+'">'+esc(s.title)+'</a><span class="sch-sym-room">'+(b.mode==='online'?'Online':(r?esc(r):'Room TBA'))+'<i class="sch-chev" aria-hidden="true">▾</i></span></summary>'+blockList(s.id,blk)+'</details>';
@@ -68,7 +70,10 @@ document.addEventListener('click',function(e){
 });
 /* ---------- symposium-schedule page ---------- */
 var list=document.getElementById('ss-list'),chips=document.getElementById('ss-chips');
-if(list){
+if(list&&D.scheduleLink){
+  if(chips)chips.style.display='none';
+  list.innerHTML=linkBox();
+}else if(list){
   var order=['22-pm','22-on','23-am','23-pm','23-on','24-am','24-pm'];
   chips.innerHTML=D.symposia.map(function(s){return '<a href="#'+s.id+'" title="'+esc(s.title)+'">MS'+s.no+'</a>';}).join('');
   list.innerHTML=D.symposia.map(function(s){

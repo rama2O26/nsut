@@ -1,5 +1,6 @@
 /* RAM&A 2026 — schedule data. This is the ONLY file to edit when the programme is finalised.
 
+   0) scheduleLink: while set, the contributory-talk pop-ups and the Symposium Schedules page show a link to this document instead of the talk lists. Set it to "" to restore the lists.
    1) KEYNOTES: slot 1 = plenary (one id); slots 2 and 3 = keynote talks, a list of 3 ids (null = to be announced). Set each slot to a speaker id from keynoteSpeakers, e.g.  "22-1": "sanjeev-singh"
       (slot "22-1" = Tue 22 Dec, Keynote 1). Name, affiliation, talk title and photo come from keynoteSpeakers.
       A speaker's talk title can be edited in keynoteSpeakers[...].talk (also add .abstract if wanted).
@@ -11,6 +12,7 @@
       (on = online block, am/pm = offline). Symposium ids: ms1 … ms11 (same order as the Symposiums page).
       Anything left empty shows "to be announced". */
 window.RAMA_DATA = {
+ "scheduleLink": "https://docs.google.com/document/d/1nVFCuoi9e85eq07zfOMlrAcyMlSINKq9/edit?usp=sharing&ouid=102854789782454627784&rtpof=true&sd=true",
  "symposia": [
   {
    "id": "ms1",
@@ -197,9 +199,9 @@ window.RAMA_DATA = {
  },
  "keynoteSpeakers": {
  "ranjana-jain": {"name":"Prof. Ranjana Jain","affil":"Delhi University","talk":"","photo":"","url":""},
- "tanvi-jain": {"name":"Prof. Tanvi Jain","affil":"ISI Delhi","talk":"","photo":"inv-tanvi-jain.jpg","url":""},
+ "tanvi-jain": {"wis":true,"name":"Prof. Tanvi Jain","affil":"ISI Delhi","talk":"","photo":"inv-tanvi-jain.jpg","url":""},
  "dharmraja": {"name":"Prof. S. Dharmraja","affil":"IIT Delhi","talk":"","photo":"dharmraja.jpg","url":""},
- "watcharaporn-cholamjiak": {"name":"Prof. Watcharaporn Cholamjiak","affil":"University of Phayao, Thailand","talk":"","photo":"watcharaporn-cholamjiak.jpg","url":""},
+ "watcharaporn-cholamjiak": {"wis":true,"name":"Prof. Watcharaporn Cholamjiak","affil":"University of Phayao, Thailand","talk":"","photo":"watcharaporn-cholamjiak.jpg","url":""},
  "naim-latif-braha": {
   "name": "Prof. Naim Latif Braha",
   "affil": "University of Prishtina, Kosovo",
